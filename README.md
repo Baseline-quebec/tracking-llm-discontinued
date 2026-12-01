@@ -52,8 +52,9 @@ flowchart TD
 | claude-instant-1.2 | anthropic | shutdown | 2024-11-06 |
 | claude-opus-4-1-20250805 | anthropic | shutdown | 2026-08-05 |
 | claude-opus-4-20250514 | anthropic | shutdown | 2026-06-15 |
+| claude-opus-4-5-20251101 | anthropic | retiring | 2027-01-22 |
 | claude-sonnet-4-20250514 | anthropic | shutdown | 2026-06-15 |
-| claude-sonnet-4-5-20250929 | anthropic | retiring | 2026-11-30 |
+| claude-sonnet-4-5-20250929 | anthropic | shutdown | 2026-11-30 |
 | embedding-001 | google | shutdown | 2025-10-30 |
 | embedding-2-preview | google | shutdown | 2026-08-10 |
 | embedding-gecko-001 | google | shutdown | 2025-10-30 |
@@ -78,7 +79,7 @@ flowchart TD
 | gemini-2.0-pro-exp | google | shutdown | 2025-12-09 |
 | gemini-2.0-pro-exp-02-05 | google | shutdown | 2025-12-09 |
 | gemini-2.5-computer-use-preview-10-2025 | google | shutdown | 2026-07-28 |
-| gemini-2.5-flash | google | deprecated |  |
+| gemini-2.5-flash | google | retiring | 2026-12-01 |
 | gemini-2.5-flash-exp-native-audio-thinking-dialog | google | shutdown | 2025-10-20 |
 | gemini-2.5-flash-image | google | retiring | 2027-03-15 |
 | gemini-2.5-flash-image-preview | google | shutdown | 2026-01-15 |
@@ -86,30 +87,32 @@ flowchart TD
 | gemini-2.5-flash-lite-preview-06-17 | google | shutdown | 2025-11-18 |
 | gemini-2.5-flash-lite-preview-09-2025 | google | shutdown | 2026-03-31 |
 | gemini-2.5-flash-native-audio-preview-09-2025 | google | deprecated |  |
-| gemini-2.5-flash-native-audio-preview-12-2025 | google | retiring | 2026-11-17 |
+| gemini-2.5-flash-native-audio-preview-12-2025 | google | retiring | 2027-03-31 |
 | gemini-2.5-flash-preview-04-17 | google | shutdown | 2025-07-15 |
 | gemini-2.5-flash-preview-05-20 | google | shutdown | 2025-11-18 |
+| gemini-2.5-flash-preview-09-2025 | google | shutdown | 2026-02-17 |
 | gemini-2.5-flash-preview-09-25 | google | shutdown | 2026-02-17 |
 | gemini-2.5-flash-preview-native-audio-dialog | google | shutdown | 2025-10-20 |
-| gemini-2.5-flash-preview-tts | google | retiring | 2026-11-17 |
-| gemini-2.5-pro | google | deprecated |  |
+| gemini-2.5-flash-preview-tts | google | retiring | 2026-12-18 |
+| gemini-2.5-pro | google | retiring | 2026-12-01 |
 | gemini-2.5-pro-exp-03-25 | google | shutdown | 2025-06-26 |
 | gemini-2.5-pro-preview-03-25 | google | shutdown | 2025-12-02 |
 | gemini-2.5-pro-preview-05-06 | google | shutdown | 2025-12-02 |
 | gemini-2.5-pro-preview-06-05 | google | shutdown | 2025-12-02 |
-| gemini-2.5-pro-preview-tts | google | retiring | 2026-11-17 |
+| gemini-2.5-pro-preview-tts | google | retiring | 2026-12-18 |
 | gemini-3-pro-image-preview | google | shutdown | 2026-06-25 |
 | gemini-3-pro-preview | google | shutdown | 2026-03-09 |
 | gemini-3.1-flash-image-preview | google | shutdown | 2026-06-25 |
 | gemini-3.1-flash-lite | google | retiring | 2027-05-07 |
 | gemini-3.1-flash-lite-preview | google | shutdown | 2026-05-25 |
-| gemini-3.1-flash-live-preview | google | retiring | 2026-11-17 |
-| gemini-3.1-flash-tts-preview | google | retiring | 2026-11-17 |
+| gemini-3.1-flash-live-preview | google | shutdown | 2026-11-17 |
+| gemini-3.1-flash-tts-preview | google | retiring | 2026-12-18 |
 | gemini-embedding-001 | google | retiring | 2028-05-14 |
-| gemini-embedding-2-preview | google | deprecated |  |
+| gemini-embedding-2-preview | google | shutdown | 2026-11-06 |
 | gemini-embedding-exp | google | shutdown | 2025-10-30 |
 | gemini-embedding-exp-03-07 | google | shutdown | 2025-10-30 |
 | gemini-live-2.5-flash-preview | google | shutdown | 2025-12-09 |
+| gemini-omni-1.1-flash | google | retiring | 2026-12-03 |
 | gemini-omni-flash-preview | google | shutdown | 2026-10-22 |
 | gemini-pro | google | shutdown | 2025-02-15 |
 | gemini-robotics-er-1.5-preview | google | shutdown | 2026-04-30 |
